@@ -1,0 +1,55 @@
+#abdomenTRA {
+	display: flex;
+	flex-flow: row wrap;
+}
+
+#abdomenTRA ul li {
+	font-size: medium;
+}
+
+#abdomenTRA ul h1 {
+	margin: 1%;
+}
+
+#banniereEAP {
+	background-image: url('../_imagens/banner/translation.png');
+}
+
+
+#banniereEAP  div { 
+	background-image: linear-gradient(102deg, #48c1ff, #002f76);
+	padding-top: 1.7%;
+	border-radius: 8px;
+	text-align: center;
+}
+
+#banniereEAP  div  span {
+	color: #fffef1;
+	font-size: 8vh;
+}
+
+#histoireDeCouverture div p {
+	margin: 1%;
+}
+
+#media img, #lifeSciences img, #mktResearch img {
+	width: 40px;
+	height: 40px;
+	margin: 0px 5px 0px 0px;
+}
+
+#titleLists {
+	width: max-content;
+}
+
+#lifeSciences img:hover {
+	content: url('../_imagens/icones/magnifier(light).png');
+}
+
+#media img:hover {
+	content: url('../_imagens/icones/video(light).png');
+}
+
+#mktResearch img:hover {
+	content: url('../_imagens/icones/glass(light).png');
+}

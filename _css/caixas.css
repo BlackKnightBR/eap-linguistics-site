@@ -1,0 +1,64 @@
+.container{
+	width: 100%;
+	display: flex;
+}
+
+.box5 {
+	width: 5%;
+}
+
+.box10 {
+	width: 13%;
+}
+
+.box20 {
+	width: 23%;
+}
+
+.box25 {
+	width: 27.3%;
+}
+
+.box30 {
+	width: 33.3%;
+}
+
+.box35 {
+	width: 37.3%;
+}
+
+.box40 { 
+	width: 43%;
+}
+
+.box50 { 
+	width: 53%;
+}
+
+.box60 {
+	width: 63%;
+}
+
+.box70 { 
+	width: 73%;
+}
+
+.box80 { 
+	width: 83%;
+}
+
+.box90 { 
+	width: 93%;
+}
+
+.box100 {
+	width: 100%;
+}
+
+@media only screen and (max-width: 600px) {
+  .box5,.box10, .box20, .box25, .box30, .box35, .box40, .box50, .box60, .box70, .box80, .box90 {
+    width: 100%;
+	height: max-content;
+	margin: 3%;
+  }
+}

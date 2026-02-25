@@ -1,0 +1,111 @@
+input {
+	margin-bottom: 1%;
+}
+
+form {
+	padding: 1% 3% 1% 3%;
+	border-radius: 18px;
+	height: max-content;
+	margin: 0.5% 3% 0.5% 3%;
+	display: flex;
+	flex-flow: column nowrap;
+}
+
+fieldset {
+	text-align: left;
+	border: 1px solid lightgrey;
+	border-radius: 18px;
+	margin: 3% 3% 0 3%;
+	padding: 3% 10% 3% 10%;
+	overflow-y: auto;
+}
+
+.inputText {
+	width: 50%;
+	margin: 1% 0px 1% 0px;
+}
+
+
+.submitButton {
+	margin: 1% 3% 1% 0px;
+	width: max-content;
+	height: max-content;
+	background-image: linear-gradient(102deg, #48c1ff, #3972c1);
+	color: #fffef1;
+	font-size: 20px;
+	padding: 7px;
+}
+
+#linguistsLink {
+	padding: 3%;
+}
+
+#linguists {
+	width: max-content;
+}
+
+#linguists:hover {
+	background-image: linear-gradient(-102deg, #357599, #4292bf);
+}
+
+#linguists a {
+	text-decoration: none;
+	color: #fffef1;
+	cursor: pointer;
+}
+
+#linguists a:hover {
+	color: lightblue;
+}
+
+
+#clients {
+	width: max-content;
+}
+
+
+#linguistsBox {
+	width: 8%;
+}
+
+#banniereEAP {
+	background-image: url('../_imagens/banner/contact.jpg');
+}
+
+
+#banniereEAP  div { 
+	background-image: linear-gradient(102deg, #48c1ff, #002f76);
+	padding-top: 1.7%;
+	border-radius: 8px;
+	text-align: center;
+	width:max-content;
+
+}
+
+#banniereEAP  div  span {
+	color: #fffef1;
+	font-size: 8vh;
+}
+
+#contactUs {
+	height: 900px;
+}
+
+.formHolder div{
+	display: flex;
+	justify-content: space-around;
+}
+
+@media only screen and (max-width: 820px) {
+	#contactUs {
+		height: 800px;
+	}
+	
+	#mensagemContato {
+		width: 200px;
+	}
+	
+	#mensagemLinguistas {
+		width: 200px;
+	}
+}

@@ -1,0 +1,31 @@
+#banniereEAP {
+	background-image: url('../_imagens/banner/postEditing.png');
+}
+
+
+#banniereEAP  div { 
+	background-image: linear-gradient(102deg, #48c1ff, #002f76);
+	padding-top: 1.7%;
+	border-radius: 8px;
+	text-align: center;
+}
+
+#banniereEAP  div  span {
+	color: #fffef1;
+	font-size: 8vh;
+}
+
+#histoireDeCouverture div figure {
+	height: 200px;
+	width: max-content;
+}
+
+#figure1 {
+	height: 300px;
+	width: 300px;
+}
+
+
+#histoireDeCouverture div p {
+	margin-top: 2%;
+}

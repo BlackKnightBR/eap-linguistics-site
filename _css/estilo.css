@@ -1,0 +1,319 @@
+* {
+  	margin: 0;
+  	padding: 0;
+  	box-sizing: border-box;
+  	font-family: verdana;
+	line-height: 26px;
+}
+
+p {
+	font-size: medium;
+	/* text-align: justify;
+	text-justify: inter-word; */
+}
+
+h3, h4, h1, h5, h2 {
+	color: #fffef1;
+	margin: 1%;
+}
+
+body {
+	color: #fffef1;
+	background-color: #00214d;
+}
+
+
+.bigText {
+	line-height: 40px;
+}
+
+#banniereEAP {
+	display: table;
+	background-repeat: no-repeat;
+	background-size: auto;
+	width: 100%;
+	padding: 20% 0px 0px 10%;
+	animation: enhaut 8s infinite alternate;
+	animation-delay: 2s;
+	-webkit-animation:	enhaut 8s infinite alternate;
+	-webkit-animation-delay: 2s;
+}
+
+#banniereEAP  div {
+	opacity: 0.7;
+}
+
+#lighter {
+	width: 20px;
+	height: 20px;
+	cursor: pointer;
+}
+
+
+/* -- Início das regras do cabeçalho -- */
+#enteteEAP {
+	display: inline-block;
+	height: 25px;
+	background-color: #002f76;
+	text-align: right;
+	padding-right: 10px;
+	color: #fffef1;
+}
+
+#enteteEAP span {
+	margin: 0px 18px 0px 18px;
+}
+
+#menuEAP {
+	height: 65px;
+	background-color: white;
+	flex-flow: column wrap;
+	border-bottom: 1px solid #fffef1;
+	position: sticky;
+	z-index: 20;
+	font-size: large;
+}
+
+#menuEAP figure {
+	width: 20%;
+	height: 100%;
+}
+
+
+#menuEAP figure a img {
+	padding-top: 1.7%;
+	width: 87px;
+	height: 57px;
+}
+
+#menuEAP > ul {
+	list-style: none;
+	height: 28px;
+	width: 60%;
+	display: flex;
+	flex-flow: column wrap;
+	padding-top: 1.7%;
+}
+
+#menuEAP ul li {
+	color: #2e266d;
+	font-size: small;
+}
+
+#menuEAP ul li a {
+	text-decoration: none;
+	color: darkblue;
+}
+
+#menuEAP ul li a img {
+	margin: 3% 0px 0px 2%;
+	width: 10px;
+	height: 10px;
+}
+
+#menuEAP  ul  li  a:hover {
+	color: black;
+}
+
+#menuEAP ul li a img:hover {
+	content: url('../_imagens/icones/arrow(vert).png');
+	cursor: pointer;
+}
+
+#menuEAP ul li a:hover {
+	cursor: pointer;
+	color: black;
+}
+ 
+#menuEAPalt {
+	width: 40px;
+	height: 40px;
+	margin: 1%;
+	border-radius: 5px;
+	position: absolute;
+	right: 0;
+	color: blue;
+	display: none;
+}
+
+#menuEAPalt:hover {
+	background-color: lightblue;
+}
+
+.drop3 {
+	position: absolute;
+	top: 60%;
+	right: 0;
+	color: purple;
+}
+
+.drop3 li ol {
+	list-style: none;
+}
+
+
+#quisommesnous {
+	background-color: #002f76;
+	background-image: linear-gradient(102deg, #48c1ff, #3972c1);
+	padding: 5%;
+	border-radius: 13px;
+	font-size: 20px;
+}
+
+#quisommesnous:hover {
+	color: purple;
+	background-image: linear-gradient(-102deg, #48c1ff, #3972c1);
+}
+
+.dropdown {
+	list-style: none;
+	padding-left: 1%;
+	display: none;
+}
+
+.dropdown li {
+	margin-bottom: 1%;
+	border: 1px solid lightgrey;
+	background-color: white;
+	padding: 3px;
+	opacity: 1;
+}
+
+.dropdown li a {
+	text-decoration: none;
+}
+
+.dropdown1 {
+	list-style: none;
+	padding-left: 1%;
+	display: none;
+}
+
+.dropdown1 li {
+	margin-bottom: 1%;
+	border: 1px solid lightgrey;
+	background-color: white;
+	width: max-content;
+	padding: 3px;
+	opacity: 1;
+}
+
+.dropdown1 li a {
+	text-decoration: none;
+}
+
+/* -- Fim das regras do cabeçalho -- */
+
+.max-content {
+	height: max-content;
+}
+
+/* -- Início das regras do rodapé -- */
+#piedepageEAP {
+	background-color: #27241f;
+	flex-flow: row wrap;
+	color: #fffef1;
+	padding: 0.3% 0.3% 0.7% 0.3%;
+}
+
+#piedepageEAP figure {
+	max-width: 300px;
+	max-height: 108px;
+	padding: 0px;
+	margin: 3%;
+}
+
+#piedepageEAP figure img {
+	width: 260px;
+	height: 108px;
+	margin: 0px;
+}
+
+#piedepageEAP > div {
+	padding: 3%;
+}
+
+#piedepageEAP > div > span {
+	font-size: 3vh; 
+}
+
+#piedepageEAP > div > ul {
+	list-style: none;
+	font-size: 15px;
+}
+
+#piedepageEAP > div > ul > li {
+	font-size: 16px;
+	line-height:30px;
+}
+
+#piedepageEAP  div  ul li  a {
+	margin: 1% 0 0 1%;
+	text-decoration: none;
+	color: #fffef1;
+	padding-bottom: 10px;
+}
+
+#piedepageEAP  div  ul li img {
+	width: 20px;
+	height: 24px;
+	margin-right: 5px;
+	padding-top: 5px;
+}
+
+
+
+#validationEAP {
+	max-height: 30px;
+	background-color: #002f76;
+	color: #fffef1;
+	padding: 0.2% 0px 0.7% 3%;
+}
+
+#validationEAP  span {
+	height: 90%;
+	font-size: 12px;
+}
+
+#privacy {
+	cursor: pointer;
+}
+/* -- Fim das regras do rodapé -- */
+
+
+
+/* -- Regras das classes -- */
+
+
+/* -- Media queries -- */
+
+
+@media only screen and (max-width: 820px) {
+  div {
+	  flex-flow: row wrap;
+	}
+	
+  p {
+	font-size: small;
+	}
+}
+
+@media only screen and (max-width: 900px) {
+	#menuEAP ul {
+	  display: none;
+	}
+  
+	#menuEAPalt {
+	  display: inline;
+	}
+  
+	#banniereEAP  div {
+	opacity: 1;
+	padding: 1%;
+	}
+	
+	#enteteEAP, #validationEAP span {
+		font-size: 10px;
+	}
+  
+}
